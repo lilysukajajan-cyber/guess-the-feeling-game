@@ -1,2 +1,2 @@
-# guess-the-feeling-game
+# index.html
 Interactive English learning game
